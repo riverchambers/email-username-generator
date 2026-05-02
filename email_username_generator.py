@@ -5,7 +5,7 @@
 # USER INPUT SECTION (EDIT BELOW) 
 # ================================
 
-domain = "buisness.com"   # <-- Put your company domain here (ex: company.com)
+domain = "business.com"   # <-- Put your company domain here (ex: company.com)
 
 def email_generator(name):
     split_name = name.split()
